@@ -416,3 +416,4 @@ git push origin improvement/better-readme
 - [Learn Git Branching](https://learngitbranching.js.org) — интерактивный тренажёр (очень рекомендуем пройти перед выполнением ДЗ)
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) — шпаргалка по командам
 - [Oh Shit, Git!?!](https://ohshitgit.com/) — что делать, если что-то пошло не так
+"## �� 1 GIT" 
