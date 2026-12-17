@@ -417,3 +417,4 @@ git push origin improvement/better-readme
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) — шпаргалка по командам
 - [Oh Shit, Git!?!](https://ohshitgit.com/) — что делать, если что-то пошло не так
 "## �� 1 GIT" 
+"## �� 1. GITtttt" 
